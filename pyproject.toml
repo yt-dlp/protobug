@@ -44,6 +44,14 @@ pyright = [
 static-analysis = [
   "ruff==0.14.*",
 ]
+build = [
+  "build",
+  "hatchling>=1.27.0",
+  "hatch-vcs",
+]
+pip = [
+  "pip",
+]
 
 [project.urls]
 Documentation = "https://github.com/yt-dlp/protobug?tab=readme-ov-file"
