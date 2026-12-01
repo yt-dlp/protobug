@@ -1,5 +1,5 @@
 __pycache__
 *.pyc
-
+/.venv
 /dist
 /src/**/_version.py
